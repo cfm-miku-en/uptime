@@ -1,7 +1,7 @@
 url: https://osu.direct/api/v2/s/1
-status: down
-code: 404
-responseTime: 10412
-lastUpdated: 2026-12-24T01:50:29.675Z
+status: up
+code: 200
+responseTime: 488
+lastUpdated: 2026-12-24T03:06:02.118Z
 startTime: 2026-10-03T20:33:19.186Z
 generator: Upptime <https://github.com/upptime/upptime>
