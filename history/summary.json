@@ -58,16 +58,16 @@
     "url": "https://catboy.best/api/v2/s/1",
     "icon": "https://icons.duckduckgo.com/ip3/catboy.best.ico",
     "slug": "beatmap-downloads-catboy-best",
-    "status": "down",
-    "uptime": "90.43%",
-    "uptimeDay": "57.53%",
-    "uptimeWeek": "77.12%",
-    "uptimeMonth": "84.43%",
-    "uptimeYear": "90.43%",
+    "status": "up",
+    "uptime": "90.36%",
+    "uptimeDay": "57.54%",
+    "uptimeWeek": "76.21%",
+    "uptimeMonth": "84.22%",
+    "uptimeYear": "90.36%",
     "time": 329,
-    "timeDay": 438,
-    "timeWeek": 512,
-    "timeMonth": 433,
+    "timeDay": 411,
+    "timeWeek": 504,
+    "timeMonth": 432,
     "timeYear": 329,
     "dailyMinutesDown": {
       "2026-10-31": 188,
@@ -104,7 +104,7 @@
       "2026-12-24": 110,
       "2026-12-23": 146,
       "2026-12-26": 742,
-      "2026-12-27": 158
+      "2026-12-27": 250
     }
   },
   {
