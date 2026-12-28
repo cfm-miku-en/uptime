@@ -13,7 +13,7 @@
     "time": 371,
     "timeDay": 416,
     "timeWeek": 352,
-    "timeMonth": 341,
+    "timeMonth": 339,
     "timeYear": 371,
     "dailyMinutesDown": {}
   },
@@ -31,7 +31,7 @@
     "time": 190,
     "timeDay": 105,
     "timeWeek": 216,
-    "timeMonth": 173,
+    "timeMonth": 174,
     "timeYear": 190,
     "dailyMinutesDown": {}
   },
@@ -49,7 +49,7 @@
     "time": 182,
     "timeDay": 359,
     "timeWeek": 199,
-    "timeMonth": 179,
+    "timeMonth": 180,
     "timeYear": 182,
     "dailyMinutesDown": {}
   },
@@ -59,15 +59,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/catboy.best.ico",
     "slug": "beatmap-downloads-catboy-best",
     "status": "down",
-    "uptime": "90.46%",
+    "uptime": "90.33%",
     "uptimeDay": "84.12%",
-    "uptimeWeek": "80.61%",
-    "uptimeMonth": "84.21%",
-    "uptimeYear": "90.46%",
+    "uptimeWeek": "78.92%",
+    "uptimeMonth": "83.83%",
+    "uptimeYear": "90.33%",
     "time": 331,
     "timeDay": 446,
     "timeWeek": 474,
-    "timeMonth": 434,
+    "timeMonth": 436,
     "timeYear": 331,
     "dailyMinutesDown": {
       "2026-10-31": 188,
@@ -105,7 +105,7 @@
       "2026-12-23": 146,
       "2026-12-26": 742,
       "2026-12-27": 250,
-      "2026-12-28": 0
+      "2026-12-28": 170
     }
   },
   {
@@ -122,7 +122,7 @@
     "time": 1017,
     "timeDay": 666,
     "timeWeek": 3515,
-    "timeMonth": 1438,
+    "timeMonth": 1459,
     "timeYear": 1017,
     "dailyMinutesDown": {
       "2026-11-05": 92,
